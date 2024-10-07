@@ -20,7 +20,7 @@ I (Chuck) lack the capability and ambition to truly take over WordPress: waggypu
 
 ## Why was the version history for WordPress not kept?
 
-First it saves 200MiB worth of repo size, but that's not the main reason.  As a hard fork, there will not be further updates from upstream WordPress, save for those that are ported manually. It makes little sense to keep tracking an active branch (trunk) that largely can't be cherry-picked anyway due to the major divergence caused by refactoring.  If you want to restore the history out of archaeological curiosity, pull the trunk branch of WordPress/wordpress-develop and rebase onto commit c4752a11cfc53a49b63d4b786bac9fe62eba1604.
+First it saves 200MiB worth of repo size, but that's not the main reason.  As a hard fork, there will not be further updates from upstream WordPress, save for those that are ported manually. It makes little sense to keep tracking an active branch (trunk) that largely can't be cherry-picked anyway due to the major divergence caused by refactoring.  
 
 ## How is waggypuppy properly capitalized?
 
