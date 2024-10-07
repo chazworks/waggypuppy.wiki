@@ -10,7 +10,7 @@ A larger mission for waggypuppy is still being articulated.  Watch this space.
 
 ## Why a fork?
 
-Suffice it to say that the leadership of WordPress has lately become an impediment to the continued good health of the WordPress core and its entire ecosystem.  I'll leave it there: it would make my year if there came a time when people actually forget why we forked, it'll mean we left #wpdrama behind us.
+Suffice it to say that the leadership of WordPress has lately become an impediment to the continued good health of the WordPress core and its entire ecosystem.  I'll leave it there: it would make my year if there came a time when people actually forget why we forked or who the _dramatis personae_ were when it happened.
 
 ## Cute name, but are Serious Business Users™️ going to adopt it?
 
