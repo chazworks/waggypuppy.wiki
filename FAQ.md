@@ -2,7 +2,7 @@
 
 ## What is waggypuppy?
 
-A "hard" fork of WordPress 6.7 (sometime during 6.7 beta, specifically [this commit from 2024-10-05](https://github.com/WordPress/wordpress-develop/commit/c4752a11cfc53a49b63d4b786bac9fe62eba1604)
+A "hard" fork of WordPress 6.7 (sometime during 6.7 beta, specifically [this commit from 2024-10-05](https://github.com/WordPress/wordpress-develop/commit/c4752a11cfc53a49b63d4b786bac9fe62eba1604))
 
 waggypuppy aims to be fully compatible with WordPress 6.0 and later.  Backward compatibility with older versions is not guaranteed, but any BC breaks will be well-documented and not taken lightly.
 
@@ -14,7 +14,7 @@ Suffice it to say that the leadership of WordPress has lately become an impedime
 
 ## Cute name, but are Serious Business Users™️ going to adopt it?
 
-Probably not, but the idea is to eventually support one-click "re-spins" that replace every occurrence of "waggypuppy" in the code with your preferred name.  After making a re-spin, it becomes _your_ project that you may use as you wish (under the terms of the GPL).  
+Probably not, but the idea is to eventually support one-click "re-spins" that replace every occurrence of "waggypuppy" in the code with your preferred name.  After making a re-spin, it becomes _your_ project that you may use as you wish (under the terms of the GPL).  I'm tentatively calling the process "adoption": after all, most people do choose their own name for a pet they adopt from a shelter.
 
 I (Chuck) lack the capability and ambition to truly take over WordPress: waggypuppy exists so _you_ can do so if you wish.
 
