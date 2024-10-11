@@ -12,9 +12,7 @@ Suffice it to say that the leadership of WordPress has lately become an impedime
 
 ## Cute name, but are Serious Business Users™️ going to adopt it?
 
-Probably not, but the idea is to eventually support one-click "re-spins" that replace every occurrence of "waggypuppy" in the code with your preferred name.  After making a re-spin, it becomes _your_ project that you may use as you wish (under the terms of the GPL).  I'm tentatively calling the process "adoption": after all, most people do choose their own name for a pet they adopt from a shelter.
-
-I (Chuck) lack the capability and ambition to truly take over WordPress: waggypuppy exists so _you_ can do so if you wish.
+Probably not.  waggypuppy is trying to avoid success at all costs.  It's intended to be freely forked and hacked on, and maybe someone else can turn this into a software artifact you can put a suit on.
 
 ## Why was the version history for WordPress not kept?
 
