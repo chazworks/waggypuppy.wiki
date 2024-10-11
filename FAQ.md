@@ -4,8 +4,6 @@
 
 A "hard" fork of WordPress 6.7 (sometime during 6.7 beta, specifically [this commit from 2024-10-05](https://github.com/WordPress/wordpress-develop/commit/c4752a11cfc53a49b63d4b786bac9fe62eba1604))
 
-A larger mission for waggypuppy is still being articulated.  Watch this space.
-
 ## Why a fork?
 
 Suffice it to say that the leadership of WordPress has lately become an impediment to the continued good health of the WordPress core and its entire ecosystem.  I'll leave it there: it would make my year if there came a time when people actually forget why we forked or who the _dramatis personae_ were when it happened.
