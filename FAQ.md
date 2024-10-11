@@ -4,8 +4,6 @@
 
 A "hard" fork of WordPress 6.7 (sometime during 6.7 beta, specifically [this commit from 2024-10-05](https://github.com/WordPress/wordpress-develop/commit/c4752a11cfc53a49b63d4b786bac9fe62eba1604))
 
-waggypuppy aims to be fully compatible with WordPress 6.0 and later.  Backward compatibility with older versions is not guaranteed, but any BC breaks will be well-documented and not taken lightly.
-
 A larger mission for waggypuppy is still being articulated.  Watch this space.
 
 ## Why a fork?
